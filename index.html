@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Year 2025 - By Muddabir Hamid</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0a0a23;
+  color: white;
+  overflow-x: hidden;
+}
+
+.fireworks {
+  position: fixed;
+  inset: 0;
+  background: url("https://i.gifer.com/8fC.gif") center/cover;
+  opacity: 0.18;
+  z-index: -1;
+}
+
+.container {
+  width: 100%;
+  min-height: calc(100vh - 70px); /* adjusts for nav height */
+  padding: 90px 20px 30px;
+}
+
+
+.page {
+  display: none;
+}
+
+.active {
+  display: block;
+}
+
+.title {
+  font-size: 8vw;
+  max-font-size: 45px;
+  text-align: center;
+  margin-bottom: 20px;
+  animation: fade 1.5s;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 4.5vw;
+  animation: fade 2s;
+}
+
+.notebook {
+  margin-top: 30px;
+  padding: 25px;
+  background: #fff6d6;
+  color: black;
+  border-radius: 12px;
+  animation: open 1.5s ease;
+  font-size: 18px;
+  line-height: 1.6;
+  box-shadow: 0 0 15px black;
+}
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  opacity: 0.9;
+  font-size: 14px;
+}
+
+/* TOP NAVIGATION */
+nav {
+  position: fixed;
+  top: 0;                     /* ⬅ moved here */
+  left: 0;
+  width: 100%;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  padding: 15px 5px;
+  display: flex;
+  justify-content: space-around;
+  z-index: 9999;              /* keeps nav above everything */
+}
+
+nav button {
+  border: none;
+  background: rgba(255,255,255,0.25);
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  backdrop-filter: blur(5px);
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes open {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+</style>
+
+</head>
+<body>
+
+<div class="fireworks"></div>
+
+<!-- HOME PAGE -->
+<div id="home" class="page active container">
+  <h1 class="title">🎉 Happy New Year 2026 🎉</h1>
+  <p class="subtitle">Wishing you joy, success, and light.</p>
+  <footer>Developed by <b>Muddabir Hamid</b></footer>
+</div>
+
+<!-- ABOUT ME PAGE -->
+<div id="about-me" class="page container">
+  <h1 class="title">✨About me</h1>
+  <p class="subtitle">Hey! I am Muddabir Ibni Hamid.I study in Class 10th at PMHS Gundidervesh Shopian.I am very happy because i made my first website,hope you have liked it</p>
+  <p class="subtitle">Thank you for visiting here</p>
+  <p class="subtitle">Follow on Instagram: <b>MUDDABIR_HAMID</b></p>
+  <footer>Developed by <b>Muddabir Hamid</b></footer>
+</div>
+
+<!-- TARGETS PAGE -->
+<div id="about" class="page container">
+  <h1 class="title">✨Targets</h1>
+  <p class="subtitle">
+    As we step into 2026, remember that every sunrise brings a new chance to grow, improve, and become the best version of yourself. This year is not just about goals — it’s about becoming stronger, wiser, and more confident in who you are. Leave behind your doubts, take forward your lessons, and walk into the new year with courage, positivity, and faith. May 2026 become a year of learning, success, happiness, and beautiful memories for you and everyone around you. Keep shining, keep dreaming, and never stop believing in your own </p>
+  <footer>Developed by <b>Muddabir Hamid</b></footer>
+</div>
+
+<!-- NOTEBOOK PAGE -->
+<div id="notebook" class="page container">
+  <h1 class="title">📓 Special Note</h1>
+
+  <div class="notebook">
+    As we welcome 2026, remember:<br>
+    Every day is a new page.<br>
+    Fill it with good memories, courage, blessings,  
+    and victories that make your heart shine.
+  </div>
+
+  <footer>Developed by <b>Muddabir Hamid</b></footer>
+</div>
+
+<!-- NAVIGATION AT TOP -->
+<nav>
+  <button onclick="switchPage('home')">Happy New Year</button>
+  <button onclick="switchPage('about')">Targets</button>
+  <button onclick="switchPage('notebook')">Special Note</button>
+  <button onclick="switchPage('about-me')">About Me</button>
+</nav>
+
+<script>
+function switchPage(pageId) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById(pageId).classList.add('active');
+}
+</script>
+
+</body>
+</html>
